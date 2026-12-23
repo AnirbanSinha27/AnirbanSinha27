@@ -1,90 +1,32 @@
-<h1 align="center">Hi there, I'm Anirban 👋</h1>
+<a href="https://anirbansinha.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="img/name-dark.svg"><img src="img/name-light.svg" width="100%" alt="Hello, I'm Anirban Sinha"></picture></a>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F7F7F7&center=true&vCenter=true&width=435&lines=Full-Stack+Web+Developer;Tech+Explorer+%F0%9F%9A%80;Lifelong+Learner+%F0%9F%93%9A" alt="Typing SVG" />
-</p>
+I'm the Founding Software Engineer at [YourLio AI](https://yourlio.com). We run AI sales and support for 100+ brands, including SUGAR, Dot & Key and Soulflower.
 
----
+**[Portfolio](https://anirbansinha.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/anirbansinha27/)** · **[anirbansinha27@gmail.com](mailto:anirbansinha27@gmail.com)**
 
-## 🧠 Tech Stack
+### At YourLio AI
 
-- **Languages:**  
-  <img src="https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-004482?style=flat&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-007396?style=flat&logo=java&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+- **Storefront widget:** nudges, picking a variant inside the chat and a live cart, in Preact.
+- **Journeys:** WhatsApp flows, with a payment step that turns cash-on-delivery orders into prepaid ones.
+- **Dashboard:** Instagram sign-in, a quiz builder, popup previews and web push, in Next.js.
+- **Helpdesk:** one React inbox for WhatsApp, email and in-app chat.
+- **MCP:** Claude tools for store setup, WhatsApp automation and support reports, plus sign-in and store switching for ChatGPT.
 
-- **Frontend Development:**  
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/MUI-007FFF?style=flat&logo=mui&logoColor=white" />
-  <img src="https://img.shields.io/badge/Three.js-000000?style=flat&logo=three.js&logoColor=white" />
+### Side projects
 
-- **Backend & Tools:**  
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/WebSockets-FFA500?style=flat" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Github-181717?style=flat&logo=github&logoColor=white" />
+Most of my work code is private. These are open, and each picture opens the live app.
 
----
+<a href="https://doxlive.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/doxlive-still.webp"><img src="img/doxlive.webp" width="420" alt="DoxLive: a shared document editor with live cursors, inline comments and notifications"></picture></a> <a href="https://zephyr-lovat.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/zephyr-still.webp"><img src="img/zephyr.webp" width="420" alt="Zephyr: an online store with Razorpay checkout and a saved cart"></picture></a>
+<a href="https://coto-urwt.onrender.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/coto-still.webp"><img src="img/coto.webp" width="420" alt="CoTo: an HTML, CSS and JavaScript editor where people code together"></picture></a> <a href="https://teekraft.netlify.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/teekraft-still.webp"><img src="img/teekraft.webp" width="420" alt="TeeKraft: a 3D T-shirt customiser with colours, textures and logos"></picture></a>
 
-## 🚀 Featured Projects
+Code: [DoxLive](https://github.com/AnirbanSinha27/DoxLive), [Zephyr](https://github.com/AnirbanSinha27/Zephyr), [CoTo](https://github.com/AnirbanSinha27/CoTo), [TeeKraft](https://github.com/AnirbanSinha27/TeeKraft)
 
-- 📝 [**DoxLive**](https://github.com/AnirbanSinha27/DoxLive)  
-  Real-time collaborative document editor using Next.js, LiveBlocks, TailwindCSS, and Sentry.
+### Stack
 
-- 🛒 [**Zephyr E-Commerce**](https://github.com/AnirbanSinha27/Zephyr)  
-  A modern store with Next.js 14, Sanity CMS, Razorpay integration, and local state management.
+<a href="https://anirbansinha.vercel.app/#skills"><picture><source media="(max-width: 600px)" srcset="img/stack-phone.svg"><img src="img/stack.svg" width="100%" alt="TypeScript, JavaScript, React, Next.js, Preact, Tailwind, GSAP, TanStack Query, Playwright, Docker, Node.js, Express, MongoDB, PostgreSQL, Redis, RabbitMQ, Python, C++, Google Cloud Run, WhatsApp Cloud API, Shopify GraphQL, AI agents and MCP"></picture></a>
 
-- 🧩 [**3D Personal Portfolio**](https://github.com/AnirbanSinha27/3DPortfolio)  
-  Interactive WebGL portfolio with Three.js, Framer Motion, and EmailJS.
+### A year on GitHub
 
----
+<a href="https://github.com/AnirbanSinha27/AnirbanSinha27/blob/main/graph.mjs"><picture><source media="(max-width: 600px)" srcset="img/graph-phone.svg"><img src="img/graph.svg" width="100%" alt="My contributions over the last year as a skyline, one column a week, with a yellow square hopping across the top"></picture></a>
 
-## 🏆 Achievements
-
-- 🥇 **Top Performer** @ Travarsa Internship – trained new interns & deployed real projects with React & WebSockets  
-- 🧠 **IESIA 2024** – Presented paper: *IoT Solutions for Smart Homes* [[Link](https://link.springer.com/chapter/10.1007/978-981-97-6806-6_29)]  
-- 🥈 **Smart India Hackathon 2023** – Secured 2nd place (internal round) for smart water supply system.
-
----
-
-## 📜 Certifications
-
-- Frontend Developer (React)  
-- React Basics, JavaScript Basics, CSS Basics (HackerRank)  
-- IESIA 2024 Paper Presentation
-
----
-
-## 🎓 Education
-
-- 📚 **BCA**, Amity University Kolkata – *CGPA: 9.40*  
-- 🏫 Class XII (CBSE): 95.4% | Class X (CBSE): 97.0%
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AnirbanSinha27&show_icons=true&hide_border=true&theme=github_dark" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnirbanSinha27&layout=compact&hide_border=true&theme=github_dark" />
-  <img src="https://streak-stats.demolab.com?user=AnirbanSinha27&theme=github-dark-blue&hide_border=true" />
-</p>
-
-
----
-
-## 📫 Let's Connect
-
-<p align="left">
-  <a href="mailto:anirbansinha27@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/AnirbanSinha27"><img src="https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/anirban-sinha-4270b820a/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin&logoColor=white" /></a>
-  <a href="https://anirbansinha.vercel.app"><img src="https://img.shields.io/badge/Portfolio-00C853?style=flat&logo=about.me&logoColor=white" /></a>
-</p>
+<a href="https://github.com/AnirbanSinha27?tab=achievements"><picture><source media="(max-width: 600px)" srcset="img/badges-phone.svg"><img src="img/badges.svg" width="100%" alt="My GitHub achievements, listed on the page this links to"></picture></a>
